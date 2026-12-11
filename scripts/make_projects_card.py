@@ -25,23 +25,35 @@ BAR_H = 36
 PAD_X = 20
 LINE_H = 21.5
 FS = 13
-NAME_W = 22  # name column width in characters
+NAME_W = 25  # name column width in characters
 
 STATIC = os.environ.get("STATIC") == "1"
 
 # (dirname, stack, description, metric)
 PROJECTS = [
     (
+        "credit-risk-service/",
+        "DVC · MLflow · FastAPI · Docker",
+        "Credit-default risk API with a CI metric gate and drift monitoring",
+        "0.791 ROC-AUC",
+    ),
+    (
+        "tweet-emotion-pipeline/",
+        "DVC · scikit-learn · FastAPI",
+        "Six-stage DVC text pipeline behind a tested FastAPI service",
+        "81.3% accuracy",
+    ),
+    (
         "jobcraft/",
         "LangChain · OpenAI · FAISS · Streamlit",
-        "AI job-search agent — resume analysis, matching, interview prep",
-        "85% match accuracy",
+        "Three AI job-search agents: resume analysis, matching, interview prep",
+        "live demo",
     ),
     (
         "medbot-rag/",
         "LangChain · Pinecone · Flask",
-        "Medical Q&A grounded in trusted references via RAG",
-        "94% query accuracy",
+        "Medical Q&A that answers only from its indexed reference via RAG",
+        "live demo",
     ),
     (
         "material-classifier/",
@@ -62,8 +74,9 @@ def main():
 
     p = [
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" '
-        f'role="img" aria-label="Flagship projects: JobCraft (85% match accuracy), MedBot RAG '
-        f'(94% query accuracy), Material Classifier (96% accuracy)">',
+        f'role="img" aria-label="Flagship projects: credit-risk-service (0.791 ROC-AUC), '
+        f'tweet-emotion-pipeline (81.3% accuracy), JobCraft (three agents, live demo), '
+        f'MedBot RAG (live demo), Material Classifier (96% accuracy)">',
     ]
     if not STATIC:
         p.append(

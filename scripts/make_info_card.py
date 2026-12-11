@@ -26,7 +26,7 @@ DIM = "#8b949e"
 W = 490
 BAR_H = 36
 PAD_X = 20
-LINE_H = 27.4  # airy spacing; keeps the card's height matched to the portrait
+LINE_H = 30.14  # airy spacing; keeps the card's height matched to the portrait (10 lines)
 FS = 13
 
 KEY_W = 11  # key column width in characters
@@ -42,8 +42,7 @@ LINES = [
     ("Degrees:", "M.S. Data Science — NYIT '26 · 3.86 GPA", None),
     ("", "B.S. Computer Engineering — FAST-NUCES '24", None),
     ("Award:", "Data Science Graduate Achievement Award", None),
-    ("Founder:", "Altechra — AI software agency", None),
-    ("Shipped:", "38+ client AI/ML projects · Top Rated", None),
+    ("Upwork:", "Top Rated · 100% Job Success · 35+ contracts", None),
     ("Contact:", "linkedin.com/in/syedzulqarnainh", BLUE),
     ("Status:", "open to DS · ML · AI roles", GREEN),
 ]
@@ -87,7 +86,7 @@ def main():
 
     p = [
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" '
-        f'role="img" aria-label="Terminal card: Syed Zulqarnain Hassan — AI/ML Engineer and Data Scientist, Dix Hills NY">',
+        f'role="img" aria-label="Terminal card: Syed Zulqarnain Hassan — AI/ML Engineer and Data Scientist, New York">',
     ]
     if not STATIC:
         p.append(
