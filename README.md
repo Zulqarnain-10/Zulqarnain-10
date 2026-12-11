@@ -24,9 +24,11 @@
 
 <h3><code>zulqarnain@github:~$ ls -la ./projects</code></h3>
 
-<img src="projects.svg" width="860" alt="Flagship projects: JobCraft (AI job-search agent, 85% match accuracy), MedBot (RAG medical Q&A, 94% query accuracy), Material Classifier (CNN + sensor fusion, 96% accuracy)" />
+<img src="projects.svg" width="860" alt="Flagship projects: credit-risk-service (credit-default risk API, 0.791 ROC-AUC), tweet-emotion-pipeline (DVC text pipeline, 81.3% accuracy), JobCraft (three AI job-search agents, live demo), MedBot (RAG medical Q&A, live demo), Material Classifier (CNN + sensor fusion, 96% accuracy)" />
 
-<sub>open: [JobCraft](https://github.com/Zulqarnain-10/JobCraft) · [MedBot](https://github.com/Zulqarnain-10/AI-Powered-Medical-Chatbot-Using-LLM-s-for-Smart-Healthcare-Assistance) · [Material Classifier](https://github.com/Zulqarnain-10/Advanced-Material-Classification-Using-Sensor-Fusion-Machine-Learning)</sub>
+<sub>open: [credit-risk-service](https://github.com/Zulqarnain-10/credit-risk-service) · [tweet-emotion-pipeline](https://github.com/Zulqarnain-10/tweet-emotion-pipeline) · [JobCraft](https://github.com/Zulqarnain-10/JobCraft) · [MedBot](https://github.com/Zulqarnain-10/AI-Powered-Medical-Chatbot-Using-LLM-s-for-Smart-Healthcare-Assistance) · [Material Classifier](https://github.com/Zulqarnain-10/Advanced-Material-Classification-Using-Sensor-Fusion-Machine-Learning)</sub>
+
+<sub>live: [credit-risk](https://syedzulqarnainh-credit-risk-service.hf.space) · [tweet-emotion](https://syedzulqarnainh-tweet-emotion-pipeline.hf.space) · [JobCraft](https://syedzulqarnainh-jobcraft.hf.space) · [MedBot](https://syedzulqarnainh-medbot.hf.space)</sub>
 
 <br><br>
 
@@ -39,7 +41,7 @@
 <h3><code>zulqarnain@github:~$ ./connect.sh</code></h3>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/syedzulqarnainh)
-[![Email](https://img.shields.io/badge/Email-Say%20hello-238636?style=for-the-badge&logo=gmail&logoColor=white)](mailto:s.zulqarnain1000@gmail.com)
+[![Email](https://img.shields.io/badge/Email-Say%20hello-238636?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zulqarnainhsyed@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-161b22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Zulqarnain-10)
 
 <br>
